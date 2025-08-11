@@ -26,7 +26,7 @@ var doc=document,flower=doc.querySelector('.flower'),petalPartMarkup='<div class
     'Te quiero mucho',
     'Me tienes enamorado',
     '¡Eres especial!',
-    '¡Eres MIA ❤️!'
+    '¡Eres rica ❤️!'
   ];
   
   var wrapper = document.querySelector('.wrapper');
@@ -251,3 +251,4 @@ var doc=document,flower=doc.querySelector('.flower'),petalPartMarkup='<div class
     }
   });
 });
+
